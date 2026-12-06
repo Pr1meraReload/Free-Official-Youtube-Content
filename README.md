@@ -12,7 +12,7 @@ This list will only focus on official YouTube channels who have the rights to po
 
 [Originally](https://rentry.co/Free-Official-Youtube-Content) made by [Gordon Feetman](https://github.com/GordonFeetman0)
 
-💜A big thanks to [FMHY](https://fmhy.net/) for adding my page to [their list](https://fmhy.net/video#free-w-ads)💜
+[![Featured on FMHY](https://cdn.jsdelivr.net/gh/JMcrafter26/badges@main/src/assets/available/fmhy/cozy.svg)](https://fmhy.net/) 
 
 Also a big thanks to [all the members of the FMHY Discord server](https://github.com/fmhy/FMHY/wiki/FMHY-Discord) for suggesting me most of these channels
 
@@ -54,13 +54,15 @@ Also a big thanks to [all the members of the FMHY Discord server](https://github
 
 [**Aniplex USA**](https://www.youtube.com/@AniplexUSA) (Trailers, OPs/EDs, and clips from major series like Demon Slayer and Fate)
 
-[**Bushiroad Official Channel**](https://www.youtube.com/@bushi_PR) (Promotional content, clips, and sometimes full episodes related to their franchises)
-
 [**Bandai Namco Filmworks Channel**](https://www.youtube.com/@bandainamcofilmworks/) (Official channel featuring trailers, music videos, and promotional content for anime produced by Bandai Namco Filmworks)
+
+[**BEYBLADE English - Official Channel**](https://www.youtube.com/beybladeofficial) 
+
+[**Bushiroad Official Channel**](https://www.youtube.com/@bushi_PR) (Promotional content, clips, and sometimes full episodes related to their franchises)
 
 [**Cartoon PowerUP**](https://www.youtube.com/@CartoonPowerUp) (Inactive, mostly anime, some cartoons)
 
-[**Chibi Maruko Channel**](https://www.youtube.com/@chibimarukochannelofficial) 
+[**Chibi Maruko Channel**](https://www.youtube.com/@chibimarukochannelofficial) (Full episodes and clips of the Japanese family anime) 
 
 [**Crunchyroll Collection**](https://www.youtube.com/@crunchyroll) (Clips, trailers, and openings/endings from popular anime)
 
@@ -74,11 +76,13 @@ Also a big thanks to [all the members of the FMHY Discord server](https://github
 
 [**GONZO**](https://www.youtube.com/@gonzo) (full episodes, clips and more for anime like Kaleido Star and Basilisk : Ouka Ninpouchou)
 
-[**Gundaminfo**](https://www.youtube.com/@gundaminfo) (Trailers, special contents...)
+[**Gundaminfo**](https://www.youtube.com/@gundaminfo) (Trailers, special contents, full Gundam episodes...)
 
 [**GKIDS Films**](https://www.youtube.com/@GKIDStv) (Trailers and clips from acclaimed animated films from around the world)
 
 [**HIDIVE**](https://www.youtube.com/@HIDIVE) (Trailers and clips for various anime series)
+
+[**It's Anime powered by REMOW**](https://www.youtube.com/@ItsAnimeJP) (Select anime clips and full episodes of shows licensed by REMOW)
 
 [**KADOKAWAanime**](https://www.youtube.com/@KADOKAWAanime) (Trailers and clips from Kadokawa-produced anime)
 
@@ -118,19 +122,17 @@ Also a big thanks to [all the members of the FMHY Discord server](https://github
 
 [**Adventure Time**](https://www.youtube.com/@AdventureTime) (Mostly clips and compilations, but some full episodes and marathons)
 
-[**Adult Swim**](https://www.youtube.com/@adultswim) 
+[**Adult Swim**](https://www.youtube.com/@adultswim) ( Adult Swim is famous for surreal, dark humor, shock comedy, and experimental animation.) 
 
 [**Angry Birds**](https://www.youtube.com/@AngryBirds) (Full episodes of the animated series)
 
 [**AniDom**](https://www.youtube.com/@AniDom) (Fox animated shows, mostly clips)
 
-[**Aqua Teen Hunger Force**](https://www.youtube.com/@AquaTeen-HungerForce) 
+[**Aqua Teen Hunger Force**](https://www.youtube.com/@AquaTeen-HungerForce) (Surreal adult comedy with absurd and dark humor.)
 
 [**Avatar: The Last Airbender**](https://www.youtube.com/@avatarthelastairbender) (Official clips, compilations, and full episodes)
 
 [**Ben 10**](https://www.youtube.com/@Ben10) (Official clips, compilations, and full episodes, in English)
-
-[**Bugs Bunny**](https://www.youtube.com/@looneytunes) (Classic Looney Tunes shorts and clips)
 
 [**Cartoon Hangover**](https://www.youtube.com/@CartoonHangover) (Home of Bravest Warriors and other indie animations)
 
@@ -248,6 +250,8 @@ Also a big thanks to [all the members of the FMHY Discord server](https://github
 
 [**Titeuf Saison 4 Officiel**](https://www.youtube.com/@TiteufSaison4Off) (Full episodes and compilations, French only)
 
+[**Total Drama**](https://www.youtube.com/@TotalDramaOfficial/) (Mostly clips, constantly livestreaming compilations)
+
 [**Totally Spies! Français**](https://www.youtube.com/@TotallySpiesFrançais) (Full episodes and compilations, French only)
 
 [**Totally Spies!**](https://www.youtube.com/@TotallySpiesChannel) (Full episodes and compilations, in English)
@@ -256,7 +260,7 @@ Also a big thanks to [all the members of the FMHY Discord server](https://github
 
 [**Vivziepop/SpindleHorse**](https://www.youtube.com/@SpindleHorse) (Not suitable for kids, full episodes and related content)
 
-[**Wallace & Gromit**](https://www.youtube.com/@WallaceAndGromitOfficial) 
+[**Wallace & Gromit**](https://www.youtube.com/@WallaceAndGromitOfficial) (Full films, clips, compilations, and live streams)
 
 [**WB Kids**](https://www.youtube.com/@WBKids) (A mix of clips and full episodes from the Warner Bros. animation library)
 
@@ -300,7 +304,7 @@ Also a big thanks to [all the members of the FMHY Discord server](https://github
 
 [**H2O - just add water**](https://www.youtube.com/@h2o.official) (Full episodes of H2O - just add water and Mako Mermaids)
 
-[**Hello Jadoo TV**](https://www.youtube.com/hellojadooya)
+[**Hello Jadoo TV**](https://www.youtube.com/hellojadooya) (Full episodes and clips of the Korean kids animation)
 
 [**Horrid Henry**](https://www.youtube.com/@HorridHenry) (Full episodes of the British animated series)
 
@@ -428,6 +432,8 @@ Also a big thanks to [all the members of the FMHY Discord server](https://github
 
 [**Computer History Archives Project ("CHAP")**](https://www.youtube.com/@ComputerHistoryArchivesProject) (Archive of old films about computer history)
 
+[**CNA Insider**](https://www.youtube.com/@CNAInsider) (Stories about Asia, mostly Singapore)
+
 [**Curiosity Stream**](https://www.youtube.com/@CuriosityStreaming) (Trailers, parts of, and full, documentaries)
 
 [**Discovery**](https://www.youtube.com/@discovery) (Clips and full episodes from Discovery Channel documentaries and series)
@@ -446,7 +452,7 @@ Also a big thanks to [all the members of the FMHY Discord server](https://github
 
 [**Frontline PBS**](https://www.youtube.com/@frontline) (Investigative Journalism)
 
-[**From the Vault of MIT**](https://www.youtube.com/@FromTheVaultofMIT) 
+[**From the Vault of MIT**](https://www.youtube.com/@FromTheVaultofMIT) (Historical MIT science, technology, and archival footage)
 
 [**Grow**](https://www.youtube.com/channel/UCCYhvWD88Mbd2M14GqpPM9A/featured) (Full documentaries)
 
@@ -464,7 +470,7 @@ Also a big thanks to [all the members of the FMHY Discord server](https://github
 
 [**Kinolibrary**](https://www.youtube.com/@thekinolibrary) (Archival and restoring of high quality public domain footage)
 
-[**Lawrence Livermore National Laboratory**](https://www.youtube.com/@LivermoreLab/) 
+[**Lawrence Livermore National Laboratory**](https://www.youtube.com/@LivermoreLab/) (Science, technology, research, and national-lab videos) 
 
 [**Look in The Past War Archives**](https://www.youtube.com/@LookinThePastWarArchives) (Restored and colorized historical war footage and documentaries)
 
@@ -480,7 +486,7 @@ Also a big thanks to [all the members of the FMHY Discord server](https://github
 
 [**Moonpans**](https://www.youtube.com/@Moonpans/) (Apollo Panoramas and upscaled Apollo Mission Footage) 
 
-[**NASA**](https://www.youtube.com/@NASA) (live, Informative videos and some full original documentaries)
+[**NASA**](https://www.youtube.com/@NASA) (live, Informative videos and some full original documentaries) 
 
 [**NASA's Ames Research Center**](https://www.youtube.com/@NASAAmes) (Clips from documentaries and tests)
 
@@ -496,7 +502,7 @@ Also a big thanks to [all the members of the FMHY Discord server](https://github
 
 [**NASA Video**](https://www.youtube.com/@nasagovvideo) (Videos from NASA, not all in English)
 
-[**NASA Science**](https://www.youtube.com/@NASAScience)
+[**NASA Science**](https://www.youtube.com/@NASAScience) (Space, astronomy, science, missions, and discovery videos)
 
 [**National Geographic**](https://www.youtube.com/@NatGeo) (Full episodes and clips)
 
@@ -530,7 +536,7 @@ Also a big thanks to [all the members of the FMHY Discord server](https://github
 
 [**Sen**](https://www.youtube.com/@Sen) (Earth from space in 4K | 4K Livestream of Earth from Space | Live Views from ISS)
 
-[**Shuttlesource**](https://www.youtube.com/@Shuttlesource) 
+[**Shuttlesource**](https://www.youtube.com/@Shuttlesource) (Rare Space Shuttle footage, launches, and mission archives)
 
 [**Smithsonian Channel**](https://www.youtube.com/@SmithsonianChannel) (History, science, and culture documentaries produced by the Smithsonian Institution.)
 
@@ -538,7 +544,7 @@ Also a big thanks to [all the members of the FMHY Discord server](https://github
 
 [**Standart**](https://www.youtube.com/channel/UCZUkQij64MCMH-3b1ycUGjg/featured) (Full documentaries)
 
-[**Steve Jobs Archive**](https://www.youtube.com/@Steve-Jobs-Archive) 
+[**Steve Jobs Archive**](https://www.youtube.com/@Steve-Jobs-Archive) (Steve Jobs talks, interviews, speeches, and archival footage)
 
 [**Survive Plus**](https://www.youtube.com/@SurvivePlus/) (Full documentaries) 
 
@@ -585,6 +591,8 @@ Also a big thanks to [all the members of the FMHY Discord server](https://github
 [**A&E**](https://www.youtube.com/@AETV) (Clips)
 
 [**Animation World Network**](https://www.youtube.com/@AWN-AnimationWorldNetwork) (Trailers, clips and Featurettes from upcoming animated movies (including fully animated movies and CG animated movies/movies who use a lot of CGI constantly))
+
+[**Architectural Digest**](https://www.youtube.com/@Archdigest) 
 
 [**Apple TV**](https://www.youtube.com/@AppleTV) (Trailers, sneak peeks, and clips for Apple TV original content)
 
@@ -697,6 +705,8 @@ Also a big thanks to [all the members of the FMHY Discord server](https://github
 [**Lionsgate Movies**](https://www.youtube.com/@LionsgateMovies) (Trailers and some extra content)
 
 [**Marvel**](https://www.youtube.com/@marvel) (Trailers, clips, and exclusive content from the Marvel Cinematic Universe)
+
+[**MARVELOUS The Show**](https://www.youtube.com/@marveloustheshow) 
 
 [**MTV UK**](https://www.youtube.com/@MTVUK) (Music videos, reality show clips, and entertainment content)
 
@@ -908,7 +918,7 @@ Also a big thanks to [all the members of the FMHY Discord server](https://github
 
 [**Spider-Man**](https://www.youtube.com/spiderman) (Clips, extras and Movie tie-ins like "the spider within")
 
-[**The Asylum**](https://www.youtube.com/@theasylum) (The official home for trailers of mockbusters and B-movies)
+[**The Asylum**](https://youtube.com/@theasylummoviechannel) (The official home for trailers of mockbusters and B-movies)
  
 [**Timeless Classic Movies**](https://www.youtube.com/@TimelessClassicMovies) (Public domain classic movies from the Golden Age of Hollywood)
 
@@ -1009,6 +1019,8 @@ Also a big thanks to [all the members of the FMHY Discord server](https://github
 [**Law & Order**](https://www.youtube.com/@LawAndOrderNBC) (Long clips and compilations)
 
 [**LOL! Network**](https://www.youtube.com/@LOLNetwork) (U.S. comedy TV shows and a few movies)
+
+[**MAFIA the GAME**](https://www.youtube.com/@foundersfundmafia) (Tech industry legends/a group of tech leaders play Mafia)
 
 [**Master Chef UK**](https://www.youtube.com/@MasterChefUK) (Full episodes and clips)
 
@@ -1200,6 +1212,8 @@ Also a big thanks to [all the members of the FMHY Discord server](https://github
 
 [**All Elite Wrestling**](https://www.youtube.com/@AEW) (Clips, highlights, and full matches)
 
+[**America's Cup**](https://www.youtube.com/@americascup) 
+
 [**Arcteryx**](https://www.youtube.com/@arcteryx) (Outdoor adventure and climbing content)
 
 [**Australian Open**](https://www.youtube.com/@australianopen) 
@@ -1323,11 +1337,15 @@ NPB [Pacific League English](https://www.youtube.com/@PacificLeagueTVEngofficial
 
 [**Olympics**](https://www.youtube.com/Olympics) (Olympic Games Archives, Highlights and Others)
 
+[**On Ice Perspectives**](https://www.youtube.com/@OnIcePerspectives/) (First Ever Olympic figure skating camera operator)
+
 [**Overtime**](https://www.youtube.com/@overtime) (Highlights and stories focusing on the next generation of athletes)
 
 [Paralympics](https://www.youtube.com/@paralympics) (Paralympic Games Archives, Highlights and Others)
 
 [**Practical Competition Shooting League/ PCSL**](https://www.youtube.com/@PCS_League) 
+
+[**Professional Darts Corporation**](https://www.youtube.com/@officialpdc)
 
 [**PGA TOUR**](https://www.youtube.com/@PGATour) (Tournament highlights, player features, and iconic shots)
 
@@ -1344,6 +1362,8 @@ NPB [Pacific League English](https://www.youtube.com/@PacificLeagueTVEngofficial
 [**Serie A**](https://www.youtube.com/@seriea) (Clips, highlights and extras)
 
 [**Shooting USA**](https://www.youtube.com/@ShootingUSA/) 
+
+[**Skating ISU**](https://www.youtube.com/@SkatingISU)
 
 [**Sky Sports**](https://www.youtube.com/@skysports) (Highlights, clips, though mostly extra content)
 
@@ -1402,6 +1422,8 @@ NPB [Pacific League English](https://www.youtube.com/@PacificLeagueTVEngofficial
 [**BLAST Premier CS2 Highlights**](https://www.youtube.com/@BLASTPremierHighlights/) ([GOLD GOLD GOLD!](https://www.youtube.com/@ohnepixel))
 
 [**BLAST Premier VOD Archive**](https://www.youtube.com/@BLASTPremierVOD)
+
+[**Classic Tetris**](https://www.youtube.com/@ClassicTetris) 
 
 [**ESL Archives**](https://www.youtube.com/eslarchives)
 
@@ -1473,6 +1495,8 @@ NPB [Pacific League English](https://www.youtube.com/@PacificLeagueTVEngofficial
 
 [**Alter**](https://www.youtube.com/@WatchALTER) (short horror films) (owned by [Gunpowder & Sky](https://en.wikipedia.org/wiki/Gunpowder_%26_Sky) )
 
+[**A Memory Owed (2025)**](https://www.youtube.com/@amemoryowedfilm/videos) (Full Short Film) 
+
 [**CalArts**](https://www.youtube.com/@calartsofficial) (Student animated shorts from the famous art school)
 
 [**CGMeetup**](https://www.youtube.com/@CGMeetup) (A large collection of CGI and animated short films)
@@ -1539,7 +1563,7 @@ A big thank you to everyone who has contributed to making this list awesome! You
 #### [If you want me to support me and the list, use my referral link next time you renew/buy your TorBox subscription!](https://torbox.app/subscription?referral=d14ecebf-c144-4548-9762-501bd6cd62a3) You receive an extra 7 days times the number of months purchased added to the plan you purchased [if you use my referral code.](https://torbox.app/subscription?referral=d14ecebf-c144-4548-9762-501bd6cd62a3)  
 [Buy second hand Blu-rays(1080p/4K and lossless audio) and DVDs(480p and audio on par with streaming services) of the movies and shows you love and will watch more than once, they are cheap af, often have extra content, you can keep and watch it forever and no one can take it away.](https://torbox.app/subscription?referral=d14ecebf-c144-4548-9762-501bd6cd62a3)
 #### If you enjoy using this list, a star on github would be greatly appreciated! [If you want me to support me and the list, use my referral link next time you renew/buy your TorBox subscription!](https://torbox.app/subscription?referral=d14ecebf-c144-4548-9762-501bd6cd62a3) You receive an extra 7 days times the number of months purchased added to the plan you purchased [if you use my referral code.](https://torbox.app/subscription?referral=d14ecebf-c144-4548-9762-501bd6cd62a3)  
-[Awesome list of official YouTube channels offering Movies, Anime, Cartoons, Documentaries, TV Shows & More. Includes content like Frozen shorts, Disney's Parks, TV & movie clips & clip compilations, Pokemon, SpongeBob, Breaking Bad, Harry Potter, HBO, BBC, WWE, NBA, F1, UFC, NASA, NFL, Sony, Universal, MLB, Netflix, DC, FIFA, Netflix, PGA, Apple TV](https://torbox.app/subscription?referral=d14ecebf-c144-4548-9762-501bd6cd62a3)
+[Awesome list of official YouTube channels offering Movies, Anime, Cartoons, Documentaries, TV Shows & More. Includes content like Frozen shorts, Disney's Parks, TV & movie clips & clip compilations, Pokemon, SpongeBob, Breaking Bad, Harry Potter, HBO, BBC, WWE, NBA, F1, UFC, NASA, NFL, Sony, Universal, MLB, Netflix, DC, FIFA, Netflix, PGA, Apple TV, Tangled: The Series, GLITCH, Dreamworks](https://torbox.app/subscription?referral=d14ecebf-c144-4548-9762-501bd6cd62a3)
 #### [If you want me to support me and the list, use my referral link next time you renew/buy your TorBox subscription!](https://torbox.app/subscription?referral=d14ecebf-c144-4548-9762-501bd6cd62a3) You receive an extra 7 days times the number of months purchased added to the plan you purchased [if you use my referral code.](https://torbox.app/subscription?referral=d14ecebf-c144-4548-9762-501bd6cd62a3)  
 #### If you enjoy using this list, a star on github would be greatly appreciated! [If you want me to support me and the list, use my referral link next time you renew/buy your TorBox subscription!](https://torbox.app/subscription?referral=d14ecebf-c144-4548-9762-501bd6cd62a3) You receive an extra 7 days times the number of months purchased added to the plan you purchased [if you use my referral code.](https://torbox.app/subscription?referral=d14ecebf-c144-4548-9762-501bd6cd62a3)  
 #### Contributors have worked very hard on writing and maintaining this list! 
@@ -1549,11 +1573,11 @@ Including a channel or website on here does not mean that I endose or agree with
 #### [If you want me to support me and the list, use my referral link next time you renew/buy your TorBox subscription!](https://torbox.app/subscription?referral=d14ecebf-c144-4548-9762-501bd6cd62a3) You receive an extra 7 days times the number of months purchased added to the plan you purchased [if you use my referral code.](https://torbox.app/subscription?referral=d14ecebf-c144-4548-9762-501bd6cd62a3)  
 [Original list on Rentry](https://rentry.co/Free-Official-Youtube-Content)
 #### [If you want me to support me and the list, use my referral link next time you renew/buy your TorBox subscription!](https://torbox.app/subscription?referral=d14ecebf-c144-4548-9762-501bd6cd62a3) You receive an extra 7 days times the number of months purchased added to the plan you purchased [if you use my referral code.](https://torbox.app/subscription?referral=d14ecebf-c144-4548-9762-501bd6cd62a3)  
-<a href="https://torbox.app/subscription?referral=d14ecebf-c144-4548-9762-501bd6cd62a3">
+<a href="https://star-history.dera.page/#SuperAB123/Free-Official-Youtube-Content&type=date">
  <picture>
-   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=SuperAB123/Free-Official-Youtube-Content&type=date&theme=dark&legend=top-left" />
-   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=SuperAB123/Free-Official-Youtube-Content&type=date&legend=top-left" />
-   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=SuperAB123/Free-Official-Youtube-Content&type=date&legend=top-left" />
+   <source media="(prefers-color-scheme: dark)" srcset="https://star-history.dera.page/svg?repos=SuperAB123/Free-Official-Youtube-Content&type=date&theme=dark&legend=top-left" />
+   <source media="(prefers-color-scheme: light)" srcset="https://star-history.dera.page/svg?repos=SuperAB123/Free-Official-Youtube-Content&type=date&legend=top-left" />
+   <img alt="Star History Chart" src="https://star-history.dera.page/svg?repos=SuperAB123/Free-Official-Youtube-Content&type=date&legend=top-left" />
  </picture>
 </a>
 
@@ -1562,12 +1586,13 @@ Including a channel or website on here does not mean that I endose or agree with
 #### [If you want me to support me and the list, use my referral link next time you renew/buy your TorBox subscription!](https://torbox.app/subscription?referral=d14ecebf-c144-4548-9762-501bd6cd62a3) You receive an extra 7 days times the number of months purchased added to the plan you purchased [if you use my referral code.](https://torbox.app/subscription?referral=d14ecebf-c144-4548-9762-501bd6cd62a3)  
 
 
-<a href="https://torbox.app/subscription?referral=d14ecebf-c144-4548-9762-501bd6cd62a3">
+<a href="https://star-history.dera.page/#SuperAB123/Free-Official-Youtube-Content&type=timeline">
  <picture>
-   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=SuperAB123/Free-Official-Youtube-Content&type=timeline&theme=dark&legend=top-left" />
-   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=SuperAB123/Free-Official-Youtube-Content&type=timeline&legend=top-left" />
-   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=SuperAB123/Free-Official-Youtube-Content&type=timeline&legend=top-left" />
+   <source media="(prefers-color-scheme: dark)" srcset="https://star-history.dera.page/svg?repos=SuperAB123/Free-Official-Youtube-Content&type=timeline&theme=dark&legend=top-left" />
+   <source media="(prefers-color-scheme: light)" srcset="https://star-history.dera.page/svg?repos=SuperAB123/Free-Official-Youtube-Content&type=timeline&legend=top-left" />
+   <img alt="Star History Chart" src="https://star-history.dera.page/svg?repos=SuperAB123/Free-Official-Youtube-Content&type=timeline&legend=top-left" />
  </picture>
 </a>
 
 # [If you want me to support me and the list, use my referral link next time you renew/buy your TorBox subscription!](https://torbox.app/subscription?referral=d14ecebf-c144-4548-9762-501bd6cd62a3) You receive an extra 7 days times the number of months purchased added to the plan you purchased [if you use my referral code.](https://torbox.app/subscription?referral=d14ecebf-c144-4548-9762-501bd6cd62a3)  
+You receive an extra 7 days times the number of months purchased added to the plan you purchased [if you use my referral code.](https://torbox.app/subscription?referral=d14ecebf-c144-4548-9762-501bd6cd62a3)  
